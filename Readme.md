@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: March 24, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 CPU path tracer developed in C++ on top of the [Nori](https://wjakob.github.io/nori/) educational rendering framework, implementing and studying **Monte Carlo techniques** for physically based rendering and global illumination.
