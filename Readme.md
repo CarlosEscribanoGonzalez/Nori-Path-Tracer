@@ -87,5 +87,5 @@ The project includes experiments comparing:
 * Nori
 
 ## Disclaimer
-The source code is not included in this repository because the project was developed on top of the Nori framework and is subject to its licensing and distribution restrictions.
+The source code is not included in this repository because the project was developed on top of the Nori educational framework and is subject to its licensing and distribution restrictions.
 This repository therefore contains the project documentation, rendered results and visual comparisons of the implemented techniques, while the implementation itself remains private.
