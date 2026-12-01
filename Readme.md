@@ -3,7 +3,7 @@
 * **Context:** Master's Degree Project
 
 ## Overview
-CPU path tracer developed in C++ on top of the [Nori](https://wjakob.github.io/nori/) educational rendering framework, implementing and studying Monte Carlo techniques for physically based rendering and global illumination.
+CPU path tracer developed in C++ on top of the [Nori](https://wjakob.github.io/nori/) educational rendering framework, implementing and studying **Monte Carlo techniques** for physically based rendering and global illumination.
 The project was developed incrementally, from sampling and direct lighting to a full path tracer with next event estimation, multiple importance sampling and microfacet materials.
 
 ## Features
